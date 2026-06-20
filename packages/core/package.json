@@ -43,7 +43,7 @@
     "typescript": "~4.3.5"
   },
   "dependencies": {
-    "axios": "^0.21.1",
+    "axios": "^1.18.0",
     "client-oauth2": "^4.2.5",
     "cron": "~1.7.2",
     "crypto-js": "~4.1.1",
@@ -58,7 +58,7 @@
     "qs": "^6.10.1",
     "request": "^2.88.2",
     "request-promise-native": "^1.0.7",
-    "uuid": "^8.3.2"
+    "uuid": "^14.0.1"
   },
   "jest": {
     "transform": {
